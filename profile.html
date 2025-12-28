@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Fashion Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="FashionStore">
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="cart.html">Cart</a>
+                    <a href="orders.html">Orders</a>
+                </nav>
+                <div class="nav-icons">
+                    <a href="profile.html" class="active">Profile</a>
+                    <a href="index.html" class="btn btn-sm">Logout</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="profile-header">
+        <div class="container">
+            <h1>Welcome, John Doe</h1>
+            <p class="text-muted">Manage your account and view orders.</p>
+        </div>
+    </div>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="profile-grid">
+                <!-- Sidebar -->
+                <div class="profile-sidebar">
+                    <ul class="profile-menu">
+                        <li><a href="#" class="active">Dashboard</a></li>
+                        <li><a href="orders.html">My Orders</a></li>
+                        <li><a href="#">Addresses</a></li>
+                        <li><a href="#">Account Details</a></li>
+                        <li><a href="#">Wishlist</a></li>
+                        <li style="margin-top: 20px;"><a href="#" class="text-danger">Logout</a></li>
+                    </ul>
+                </div>
+
+                <!-- Main Content -->
+                <div class="profile-content">
+                    <div style="background: #f9f9f9; padding: 20px; border: 1px solid #eee; margin-bottom: 30px;">
+                        <h3>Account Status</h3>
+                        <p><strong>Role:</strong> <span class="status-badge status-placed">CUSTOMER</span></p>
+                        <p style="margin-top: 10px;">Member since: Dec 2024</p>
+                    </div>
+
+                    <h3>Recent Orders</h3>
+                    <table class="cart-table" style="margin-top: 10px;">
+                        <thead>
+                            <tr>
+                                <th>Order</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#ORD-4921</td>
+                                <td>Dec 20, 2025</td>
+                                <td>Delivered</td>
+                                <td>$165.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                &copy; 2025 Fashion Store Management System.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

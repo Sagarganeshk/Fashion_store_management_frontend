@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Fashion Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="images/logo.png" alt="FashionStore">
+                </a>
+                <nav class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="cart.html" class="active">Cart (2)</a>
+                    <a href="orders.html">Orders</a>
+                </nav>
+                <div class="nav-icons">
+                    <a href="profile.html">Profile</a>
+                    <a href="login.html" class="btn btn-sm">Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Cart Header -->
+    <section class="section" style="padding-bottom: 20px;">
+        <div class="container">
+            <h1>Your Shopping Cart</h1>
+        </div>
+    </section>
+
+    <!-- Cart Table -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th width="50%">Product</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Total</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Item 1 -->
+                    <tr>
+                        <td>
+                            <div class="cart-product">
+                                <img src="images/product1.jpg" alt="T-Shirt" class="cart-img">
+                                <div>
+                                    <h4 style="font-size: 16px; margin-bottom: 5px;">Premium Cotton Tee</h4>
+                                    <span class="text-muted" style="font-size: 13px;">Size: L | Color: Black</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>$45.00</td>
+                        <td>
+                            <input type="number" value="1" min="1"
+                                style="width: 50px; padding: 5px; border: 1px solid #ddd;">
+                        </td>
+                        <td>$45.00</td>
+                        <td>
+                            <a href="#" class="text-danger" style="font-size: 13px;">Remove</a>
+                        </td>
+                    </tr>
+
+                    <!-- Item 2 -->
+                    <tr>
+                        <td>
+                            <div class="cart-product">
+                                <img src="images/product2.jpg" alt="Sneakers" class="cart-img">
+                                <div>
+                                    <h4 style="font-size: 16px; margin-bottom: 5px;">Urban White Sneakers</h4>
+                                    <span class="text-muted" style="font-size: 13px;">Size: 42 | Color: White</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>$120.00</td>
+                        <td>
+                            <input type="number" value="1" min="1"
+                                style="width: 50px; padding: 5px; border: 1px solid #ddd;">
+                        </td>
+                        <td>$120.00</td>
+                        <td>
+                            <a href="#" class="text-danger" style="font-size: 13px;">Remove</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cart-actions">
+                <a href="products.html" class="btn btn-outline" style="margin-right: 20px;">Continue Shopping</a>
+                <a href="#" class="btn btn-outline">Update Cart</a>
+            </div>
+
+            <!-- Cart Totals -->
+            <div class="cart-summary">
+                <h3 style="margin-bottom: 20px; border-bottom: 1px solid #ddd; padding-bottom: 10px;">Cart Totals</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$165.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span>$165.00</span>
+                </div>
+                <a href="checkout.html" class="btn btn-block" style="margin-top: 20px;">Proceed to Checkout</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="products.html">New Arrivals</a></li>
+                        <li><a href="products.html">Men</a></li>
+                        <li><a href="products.html">Women</a></li>
+                        <li><a href="products.html">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2025 Fashion Store Management System. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
